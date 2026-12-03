@@ -10,6 +10,7 @@ import Parul from "@/asset/profiles/paurl.jpg";
 
 export default function Testimonials() {
   const marqueeReviews = [
+    
     {
       img: profile,
       name: "Giri",

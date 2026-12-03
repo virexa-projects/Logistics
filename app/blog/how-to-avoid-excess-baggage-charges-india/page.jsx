@@ -11,9 +11,11 @@ export const metadata = {
     "cheap luggage shipping india",
     "avoid airline baggage fees"
   ],
+
   alternates: {
     canonical: "https://frisbi.in/blog/how-to-avoid-excess-baggage-charges-india",
   },
+
   robots: {
     index: true,
     follow: true,
@@ -95,3 +97,9 @@ function page() {
 }
 
 export default page;
+
+
+
+
+
+
