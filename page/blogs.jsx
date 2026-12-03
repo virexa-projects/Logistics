@@ -16,6 +16,8 @@ import bangalore from "@/asset/blog/blog-one.png";
 
 import baggageOne from "@/asset/blog/excess-baggage/baggage-one.png";
 
+import blog3 from "@/asset/blog/blog3.2.png";
+
 
 
 
@@ -63,6 +65,28 @@ const blogs = [
         slug: "/blog/how-to-avoid-excess-baggage-charges-india",
 
         ariaLabel: "Read more about how to avoid excess baggage charges on domestic flights in India",
+
+    },
+    
+    {
+         image: blog3,
+
+        title: " Luggage Packing Guide for Pickup and Delivery in Bangalore",
+
+        day: "13",
+
+        month: "Nov",
+
+        year: "2026",
+
+        description:
+
+            "Complete luggage packing guide for pickup and delivery in Bangalore. Learn how to pack suitcases, boxes and bags safely before door-to-door luggage pickup with Frisbi",
+
+        slug: "/blog/luggage-packing-guide-bangalore",
+        
+
+        ariaLabel: "Read more about moving to Bangalore luggage transport",
 
     },
 
