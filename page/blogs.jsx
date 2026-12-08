@@ -10,6 +10,8 @@ import Image from 'next/image';
 
 import Link from 'next/link';
 
+import { ArrowRight } from 'lucide-react';
+
 import aboutmobile from "@/asset/shippment/rate-caluculator.svg";
 
 import bangalore from "@/asset/blog/blog-one.png";
@@ -29,6 +31,10 @@ const blogs = [
         image: bangalore,
 
         title: "Moving to Bangalore? Here's the Easiest Way to Transport Your Luggage",
+
+        category: "Relocation Guide",
+
+        date: "July 13, 2026",
 
         day: "13",
 
@@ -52,6 +58,10 @@ const blogs = [
 
         title: "How to Avoid Excess Baggage Charges on Domestic Flights in India",
 
+        category: "Relocation Guide",
+
+        date: "July 26, 2026",
+
         day: "26",
 
         month: "Jul",
@@ -71,7 +81,11 @@ const blogs = [
     {
          image: blog3,
 
-        title: " Luggage Packing Guide for Pickup and Delivery in Bangalore",
+        title: "Luggage Packing Guide for Pickup and Delivery in Bangalore",
+
+        category: "Travel & Packing Tips",
+
+        date: "November 13, 2026",
 
         day: "13",
 
@@ -214,7 +228,10 @@ function Blogs() {
 
                     {blogs.map((blog, index) => (
 
-                        <div key={index} className="bg-white p-5">
+                        <div
+                            key={index}
+                            className="flex flex-col rounded-2xl border border-gray-200 bg-white p-5 transition-shadow hover:shadow-md"
+                        >
 
                             {/* Blog Image */}
 
@@ -224,76 +241,64 @@ function Blogs() {
 
                                 alt={blog.title}
 
-                                className="w-full md:h-[220px] sm:h-[220px] h-auto object-cover"
+                                className="w-full h-[220px] rounded-xl object-cover"
 
                             />
 
+                            {/* Category & Date */}
 
+                            <div className="mt-5 flex flex-wrap items-center gap-4">
+
+                                <span className="rounded-full bg-[#013efe] px-4 py-1.5 text-xs font-medium text-white">
+
+                                    {blog.category}
+
+                                </span>
+
+                                <span className="text-sm text-gray-500">
+
+                                    {blog.date}
+
+                                </span>
+
+                            </div>
 
                             {/* Title */}
 
-                            <h3 className="mt-4 text-[24px] font-semibold leading-snug">
+                            <h3 className="mt-4 text-[20px] font-bold leading-snug text-gray-900 line-clamp-2">
 
                                 {blog.title}
 
                             </h3>
 
-
-
-                            {/* Date */}
-
-                            <div className="flex justify-center mt-6">
-
-                                <div className="flex bg-[#013efe] text-white overflow-hidden">
-
-                                    <span className="px-5 py-3 border-r border-white/20">
-
-                                        {blog.day}
-
-                                    </span>
-
-                                    <span className="px-5 py-3 border-r border-white/20">
-
-                                        {blog.month}
-
-                                    </span>
-
-                                    <span className="px-5 py-3">
-
-                                        {blog.year}
-
-                                    </span>
-
-                                </div>
-
-                            </div>
-
-
-
                             {/* Description */}
 
-                            <p className="mt-6 text-gray-700 leading-8 text-[16px]">
+                            <p className="mt-3 text-[15px] leading-relaxed text-gray-500 line-clamp-2">
 
                                 {blog.description}
 
                             </p>
 
-
-
                             {/* Read More */}
 
-                            <a
+                            <div className="mt-6">
 
-                                href={blog.slug}
+                                <Link
 
-                                className="inline-block mt-4 font-semibold text-[#013efe] hover:underline"
+                                    href={blog.slug}
 
-                                aria-label={blog.ariaLabel || `Read more about ${blog.title}`}
-                            >
+                                    className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-5 py-2.5 text-sm font-semibold text-gray-900 transition-colors hover:border-[#013efe] hover:text-[#013efe]"
 
-                                Read more... <span className="sr-only"> about {blog.title}</span>
+                                    aria-label={blog.ariaLabel || `Read more about ${blog.title}`}
+                                >
 
-                            </a>
+                                    Read more <ArrowRight className="h-4 w-4" />
+
+                                    <span className="sr-only"> about {blog.title}</span>
+
+                                </Link>
+
+                            </div>
 
                         </div>
 

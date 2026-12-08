@@ -1,6 +1,7 @@
 "use client";
 import React from 'react';
 import info from "@/asset/blog/blog3.2.png";
+import blogbg from "@/asset/blog/excess-baggage/blog-bg.jpg";
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -166,7 +167,7 @@ const faqs = [
 /* --------------------------- SMALL PIECES --------------------------- */
 
 const H2 = ({ id, children }) => (
-    <h2 id={id} className="!text-[23px] font-bold text-gray-900 mb-3 mt-8 scroll-mt-24">
+    <h2 id={id} className="text-[25px] font-bold text-gray-900 mb-3 mt-10 scroll-mt-24">
         {children}
     </h2>
 );
@@ -176,18 +177,18 @@ const H3 = ({ children }) => (
 );
 
 const P = ({ children, className = "mt-4" }) => (
-    <p className={`text-lg text-gray-700 leading-9 ${className}`}>{children}</p>
+    <p className={`text-[16px] text-gray-700 leading-8 ${className}`}>{children}</p>
 );
 
 const Bullets = ({ items }) => (
-    <ul className="mt-4 list-disc pl-6 space-y-2 text-lg text-gray-700 leading-8">
+    <ul className="mt-4 list-disc pl-6 space-y-2 text-[16px] text-gray-700 leading-8">
         {items.map((t, i) => <li key={i}>{t}</li>)}
     </ul>
 );
 
-const Callout = ({ children, tone = "bg-blue-50" }) => (
-    <div className={`mt-8 rounded-2xl border-l-4 border-blue-600 ${tone} p-6`}>
-        <p className="text-lg leading-8 text-gray-700">{children}</p>
+const Callout = ({ children, tone = "bg-[#f6f8ff]" }) => (
+    <div className={`mt-8 rounded-2xl border-l-4 border-[#013efe] ${tone} p-6`}>
+        <p className="text-[16px] leading-8 text-gray-700">{children}</p>
     </div>
 );
 
@@ -197,29 +198,29 @@ function LuggagePackingGuideBangalore() {
     return (
         <main className="bg-white">
             {/* Hero */}
-            <section className="relative h-[500px] md:h-[600px]">
+            <section className="relative h-[420px] md:h-[520px] overflow-hidden bg-[#e5e7eb]">
                 <Image
-                    src={info}
+                    src={blogbg}
                     alt="Luggage packing guide for pickup and delivery in Bangalore"
                     fill
                     priority
-                    className="object-cover"
+                    className="object-cover object-right md:object-center"
                 />
 
-                <div className="absolute inset-0 bg-black/30" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#e5e7eb]/90 via-[#e5e7eb]/60 to-transparent md:hidden" />
 
-                <div className="absolute inset-0 flex items-center">
+                <div className="relative z-10 h-full flex items-center">
                     <div className="container mx-auto px-4">
-                        <div className="max-w-4xl">
-                            <span className="bg-[#013efe] text-white px-4 py-2 rounded-full text-sm font-medium">
-                                Travel &amp; Packing Tips
-                            </span>
-
-                            <h1 className="mt-6 text-white text-[32px] font-semibold leading-[44.8px] md:text-[36px] md:font-semibold md:leading-[40px]">
+                        <div className="max-w-3xl">
+                            <h1 className="text-[#1a1a1a] text-[30px] sm:text-[38px] md:text-[46px] font-semibold leading-[1.2] tracking-tight">
                                 Luggage Packing Guide for Pickup and Delivery in Bangalore: How to Pack Your Bags Safely
                             </h1>
 
-                            <p className="mt-4 text-white/90 text-sm">By Team Frisbi · 12 min read</p>
+                            <div className="mt-7 inline-flex flex-wrap items-center gap-x-7 gap-y-2 rounded-full bg-white px-7 py-3.5 text-sm md:text-[15px] text-[#1a1a1a] border border-fuchsia-100 shadow-[0_4px_24px_rgba(217,70,239,0.14)]">
+                                <span>Travel &amp; Packing Tips</span>
+                                <span>November 13, 2026</span>
+                                <span>0 Comments</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -235,9 +236,9 @@ function LuggagePackingGuideBangalore() {
                         />
                     </div>
 
-                    <div className="max-w-5xl mx-auto">
+                    <div className="max-w-4xl mx-auto">
                         {/* Intro */}
-                        <p className="text-lg text-gray-700 leading-9">
+                        <p className="text-[16px] text-gray-700 leading-8">
                             Travelling with heavy bags is tiring. Long queues, crowded stations, stairs, cabs and airport counters can turn a simple trip into a stressful one. That is why more people now send their bags ahead and travel hands-free. But there is one thing that decides how smooth this experience will be: <strong>how well your luggage is packed</strong>.
                         </p>
                         <P>
@@ -280,9 +281,9 @@ function LuggagePackingGuideBangalore() {
 
                         <div className="mt-6 grid gap-5 sm:grid-cols-2">
                             {whyPacking.map(([title, text]) => (
-                                <div key={title} className="rounded-xl border border-gray-200 bg-gray-50 p-5">
-                                    <h3 className="!text-[20px] font-semibold text-gray-900">{title}</h3>
-                                    <p className="mt-2 text-gray-600">{text}</p>
+                                <div key={title} className="rounded-2xl border-l-4 border-[#013efe] bg-[#f6f8ff] p-6">
+                                    <h3 className="!text-[19px] font-semibold text-gray-900">{title}</h3>
+                                    <p className="mt-2.5 text-[15px] leading-7 text-gray-700">{text}</p>
                                 </div>
                             ))}
                         </div>
@@ -446,7 +447,7 @@ function LuggagePackingGuideBangalore() {
                         {/* Checklist */}
                         <H2 id="checklist">Luggage Packing Checklist for Delivery</H2>
                         <P className="">Use this quick list before you book or hand over your bags:</P>
-                        <ul className="mt-4 space-y-2 text-lg text-gray-700 leading-8">
+                        <ul className="mt-4 space-y-2 text-[16px] text-gray-700 leading-8">
                             {checklist.map((t, i) => (
                                 <li key={i} className="flex items-start gap-3">
                                     <span aria-hidden="true">☐</span>
@@ -492,9 +493,9 @@ function LuggagePackingGuideBangalore() {
                         </P>
                         <div className="mt-6 grid gap-5 sm:grid-cols-2">
                             {mistakes.map(([title, text]) => (
-                                <div key={title} className="rounded-xl border border-gray-200 bg-gray-50 p-5">
-                                    <h3 className="!text-[20px] font-semibold text-gray-900">{title}</h3>
-                                    <p className="mt-2 text-gray-600">{text}</p>
+                                <div key={title} className="rounded-2xl border-l-4 border-[#013efe] bg-[#f6f8ff] p-6">
+                                    <h3 className="!text-[19px] font-semibold text-gray-900">{title}</h3>
+                                    <p className="mt-2.5 text-[15px] leading-7 text-gray-700">{text}</p>
                                 </div>
                             ))}
                         </div>
