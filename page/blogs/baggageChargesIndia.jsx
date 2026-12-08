@@ -40,16 +40,16 @@ function BaggageChargesIndia() {
 
             <section className="py-16">
                 <div className="container mx-auto px-4">
-                    <div className="my-5 mx-auto">
-                        <Image
-                            src={info}
-                            alt="You pack carefully"
+                    <div className="max-w-4xl mx-auto">
+                        <div className="my-5 mx-auto">
+                            <Image
+                                src={info}
+                                alt="You pack carefully"
+                                className="rounded-2xl w-full mx-auto"
+                            />
+                        </div>
 
-                            className="rounded-2xl md:w-[78%] w-[100%] mx-auto"
-                        />
-                    </div>
-
-                    <div className="max-w-4xl mx-auto pt-10">
+                        <div className="pt-10">
                         <p className="text-[16px] text-gray-700 leading-8">You pack carefully, reach the airport early, and then the check-in scale stops you cold: your bag is 4 kilos over, and you owe more than you paid for half your ticket. Excess baggage charges have quietly become one of the most frustrating costs of flying within India, and most travellers only discover them at the counter when it is too late to do anything about it.</p>
                         <p className="text-[16px] text-gray-700 leading-8 mt-3">The good news is that these fees are almost entirely avoidable. With a little planning, and the right alternative for heavier loads, you never have to hand over another rupee in excess baggage charges again. Here is exactly how.</p>
                         <h2 className="!text-[25px] font-bold text-gray-900 mb-3 mt-4">
@@ -72,6 +72,7 @@ function BaggageChargesIndia() {
                         <p className="text-[16px] text-gray-700 leading-8 mt-4">The biggest culprit is the single-piece rule. On low-cost domestic fares from IndiGo, SpiceJet, and Akasa, your 15 kg allowance must fit into one bag. Split it into two suitcases of 7.5 kg each and the second bag is billed as an "extra piece," often ₹1,800 to ₹3,400, even though your total weight was within limit.</p>
                         <p className="text-[16px] text-gray-700 leading-8 mt-4">The second is fare confusion. Travellers assume every ticket includes 20 kg, but allowances now vary by fare class. A Saver fare and a Flexi fare on the same flight can carry very different baggage rights.</p>
                         <p className="text-[16px] text-gray-700 leading-8 mt-4">Other frequent traps include forgetting that cabin baggage is capped at 7 kg and gets weighed at busy metro airports, underestimating the weight of gifts and shopping picked up during the trip, and leaving baggage decisions until check-in, when airport rates are at their highest. Each of these turns a manageable trip into an unexpected bill.</p>
+                        </div>
                     </div>
 
                     <section className="py-16 lg:py-10">
@@ -294,18 +295,14 @@ function BaggageChargesIndia() {
 
 
 
-                    <section className=" bg-white">
+                    <section className="bg-white">
                         <div className="mx-auto max-w-4xl">
-
-                            <div className="container mx-auto ">
-                                <div className="my-5  mx-auto">
-                                    <Image
-                                        src={why}
-                                        alt="You pack carefully"
-
-                                        className="rounded-2xl w-[100%] "
-                                    />
-                                </div>
+                            <div className="my-5 mx-auto">
+                                <Image
+                                    src={why}
+                                    alt="Why more travelers are choosing luggage delivery"
+                                    className="rounded-2xl w-full mx-auto"
+                                />
                             </div>
 
                             {/* <div className="grid lg:grid-cols-2 gap-14 items-center"> */}

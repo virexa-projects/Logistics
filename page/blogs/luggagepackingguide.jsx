@@ -228,15 +228,14 @@ function LuggagePackingGuideBangalore() {
 
             <section className="py-16">
                 <div className="container mx-auto px-4">
-                    <div className="my-5 mx-auto">
-                        <Image
-                            src={info}
-                            alt="Packing a suitcase for luggage delivery"
-                            className="rounded-2xl md:w-[50%] w-[100%] mx-auto"
-                        />
-                    </div>
-
                     <div className="max-w-4xl mx-auto">
+                        <div className="my-5 mx-auto">
+                            <Image
+                                src={info}
+                                alt="Packing a suitcase for luggage delivery"
+                                className="rounded-2xl w-full mx-auto"
+                            />
+                        </div>
                         {/* Intro */}
                         <p className="text-[16px] text-gray-700 leading-8">
                             Travelling with heavy bags is tiring. Long queues, crowded stations, stairs, cabs and airport counters can turn a simple trip into a stressful one. That is why more people now send their bags ahead and travel hands-free. But there is one thing that decides how smooth this experience will be: <strong>how well your luggage is packed</strong>.
