@@ -18,7 +18,9 @@ import bangalore from "@/asset/blog/blog-one.png";
 
 import baggageOne from "@/asset/blog/excess-baggage/baggage-one.png";
 
-import blog3 from "@/asset/blog/blog3.2.png";
+import blog3 from "@/asset/blog/luggage-packing-guide.jpg";
+
+import luggagePickup from "@/asset/blog/Luggage_pickup.png";
 
 
 
@@ -98,6 +100,31 @@ const blogs = [
             "Complete luggage packing guide for pickup and delivery in Bangalore. Learn how to pack suitcases, boxes and bags safely before door-to-door luggage pickup with Frisbi",
 
         slug: "/blog/luggage-packing-guide-bangalore",
+        
+
+        ariaLabel: "Read more about moving to Bangalore luggage transport",
+
+    },
+    {
+         image: luggagePickup,
+
+        title: "Luggage Pickup and Drop to Kempegowda International Airport (BLR) from Anywhere in Bengaluru",
+
+        category: "Travel & Packing Tips",
+
+        date: "December 09, 2026",
+
+        day: "09",
+
+        month: "Dec",
+
+        year: "2026",
+
+        description:
+
+            "Book luggage pickup and drop to Kempegowda Airport (BLR) from anywhere in Bengaluru. Door-to-door, early-morning & late-night pickup and drop, free quote.",
+
+        slug: "/blog/send-luggage-to-kempegowda-airport-bangalore",
         
 
         ariaLabel: "Read more about moving to Bangalore luggage transport",
@@ -241,7 +268,7 @@ function Blogs() {
 
                                 alt={blog.title}
 
-                                className="w-full h-[220px] rounded-xl object-cover"
+                                className="w-full h-[220px] rounded-xl object-contain"
 
                             />
 

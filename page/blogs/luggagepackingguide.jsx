@@ -1,6 +1,6 @@
 "use client";
 import React from 'react';
-import info from "@/asset/blog/blog3.2.png";
+import info from "@/asset/blog/luggage-packing-guide.jpg";
 import blogbg from "@/asset/blog/excess-baggage/blog-bg.jpg";
 import Image from 'next/image';
 import Link from 'next/link';
