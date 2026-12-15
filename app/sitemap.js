@@ -122,5 +122,11 @@ export default function sitemap() {
       changeFrequency: "yearly",
       priority: 0.7,
     },
+    {
+      url: "https://frisbi.in/blog/send-luggage-to-kempegowda-airport-bangalore",
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.7,
+    },
   ];
 }

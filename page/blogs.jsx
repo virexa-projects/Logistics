@@ -22,6 +22,8 @@ import blog3 from "@/asset/blog/luggage-packing-guide.jpg";
 
 import luggagePickup from "@/asset/blog/Luggage_pickup.png";
 
+import blog5Cover from "@/asset/blog/Blog5CoverImg.png";
+
 
 
 
@@ -129,7 +131,31 @@ const blogs = [
 
         ariaLabel: "Read more about moving to Bangalore luggage transport",
 
-    },
+    },{
+         image: blog5Cover,
+
+        title: "Standard vs Express vs Premium Luggage Delivery: Which Service Fits Your Trip?",
+
+        category: "Travel & Packing Tips",
+
+        date: "December 11, 2026",
+
+        day: "11",
+
+        month: "Dec",
+
+        year: "2026",
+
+        description:
+
+            "Compare Standard, Express and Premium luggage delivery to see which suits your trip, timeline and budget. Check your delivery cost with Frisbi’s calculator.",
+
+        slug: "/blog/standard-vs-express-vs-premium-luggage-delivery",
+        
+
+        ariaLabel: "Read more about  Standard vs Express vs Premium Luggage Delivery",
+
+    }
 
     //   {
 
