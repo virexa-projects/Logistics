@@ -81,8 +81,7 @@ export default function HeroSlider() {
           </div>
         </div>
       </section>
-      <div className=" mb-7  block md:hidden" style={{ marginTop: -180, zIndex: 24, position: "relative" }}
-      >
+      <div className="mb-7 block md:hidden -mt-[180px] z-[24] relative">
         <PorterPickupDrop />
       </div>
     </div>

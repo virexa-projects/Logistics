@@ -1,4 +1,3 @@
-"use client";
 import React from 'react';
 import info from "@/asset/blog/luggage-packing-guide.jpg";
 import blogbg from "@/asset/blog/excess-baggage/blog-bg.jpg";

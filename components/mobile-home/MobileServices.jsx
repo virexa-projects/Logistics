@@ -63,15 +63,11 @@ export default function MobileServices() {
       <div className="relative pb-6 max-w-md mx-auto">
         {servicesList.map((svc, i) => {
           const isFeature = svc.isFeature;
+          const zIndexClass = ["z-[10]", "z-[11]", "z-[12]"][i] || "z-[10]";
           return (
             <div
               key={i}
-              style={{
-                position: "sticky",
-                top: "70px",
-                zIndex: i + 10,
-              }}
-              className={`relative ${isFeature
+              className={`sticky top-[70px] ${zIndexClass} ${isFeature
                 ? "bg-white rounded-3xl p-8 h-[500px]"
                 : `${svc.bg} rounded-3xl p-6 md:p-8 lg:p-10 h-[500px]`
                 } flex flex-col justify-between shadow-[0_12px_32px_rgba(0,0,0,0.08)] border border-black/5 overflow-hidden mb-8 last:mb-0`}

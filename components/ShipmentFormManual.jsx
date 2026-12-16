@@ -3,8 +3,6 @@
 import { useState, useMemo, useEffect, useRef } from "react";
 import { toast } from "react-hot-toast";
 import { useRouter } from "next/navigation";
-import jsPDF from "jspdf";
-import html2canvas from "html2canvas";
 import { Loader2 } from "lucide-react";
 import InvoiceContent from "./InvoiceContent";
 import { API_CONFIG } from "@/utils/apiConfig";
@@ -403,6 +401,10 @@ export default function ShipmentFormManual({
     };
 
     const downloadInvoice = async () => {
+        const [{ default: html2canvas }, { default: jsPDF }] = await Promise.all([
+            import("html2canvas"),
+            import("jspdf"),
+        ]);
         const canvas = await html2canvas(invoiceRef.current, {
             scale: 2,
             backgroundColor: "#fff",
@@ -1353,12 +1355,7 @@ export default function ShipmentFormManual({
                         <div className="flex justify-end mt-6">
                             <button
                                 onClick={downloadInvoice}
-                                style={{
-                                    backgroundColor: "#2563EB",
-                                    color: "#fff",
-                                    padding: "10px 24px",
-                                    borderRadius: 8,
-                                }}
+                                className="bg-[#2563EB] text-white px-6 py-[10px] rounded-[8px]"
                             >
                                 Download PDF
                             </button>
