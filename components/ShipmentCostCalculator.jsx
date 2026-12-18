@@ -275,9 +275,9 @@ export default function ShipmentCalculator({ pickupFromUrl, dropFromUrl }) {
     setIsCalculating(true);
 
     const serviceRates = {
-      Express: { base: 699, perKg: 109 },
-      Standard: { base: 499, perKg: 79 },
-      Premium: { base: 999, perKg: 249 },
+      Express: { base: 699, perKg: 199 },
+      Standard: { base: 499, perKg: 129 },
+      Premium: { base: 999, perKg: 499 },
     };
 
     const selectedService = serviceRates[service];
