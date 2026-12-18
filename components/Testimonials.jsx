@@ -51,8 +51,7 @@ export default function Testimonials() {
           {[...marqueeReviews, ...marqueeReviews].map((item, i) => (
             <div
               key={i}
-              className="w-[400px] bg-white p-10 rounded-3xl flex-shrink-0"
-              style={{ border: "2px solid #f5f5f5" }}
+              className="w-[400px] bg-white p-10 rounded-3xl flex-shrink-0 border-2 border-[#f5f5f5]"
             >
               <div className="flex items-center">
                 <Image

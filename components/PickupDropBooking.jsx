@@ -290,7 +290,7 @@ export default function PorterPickupDrop() {
         </div>
 
 
-        <div style={{ textAlign: "center" }}>
+        <div className="text-center">
           {/* BUTTON */}
           <button
             onClick={handleBookNow}

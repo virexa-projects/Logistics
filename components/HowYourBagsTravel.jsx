@@ -57,23 +57,6 @@ export default function HowYourBagsTravel({ variant = "both" }) {
 
   return (
     <section className="bg-white">
-      {/* Hide scrollbars completely */}
-      <style>{`
-        .bags-swiper .swiper-wrapper {
-          align-items: stretch;
-        }
-        .bags-swiper::-webkit-scrollbar {
-          display: none !important;
-          width: 0px !important;
-          height: 0px !important;
-        }
-        .mobile-bags-swiper,
-        .mobile-bags-swiper .swiper-wrapper,
-        .mobile-bags-swiper .swiper-slide {
-          touch-action: pan-y !important;
-          pointer-events: none !important;
-        }
-      `}</style>
 
       {/* ============================================================
           DESKTOP VIEW
@@ -186,7 +169,7 @@ export default function HowYourBagsTravel({ variant = "both" }) {
           </div>
 
           {/* Mobile vertical Swiper container */}
-          <div className="w-full pointer-events-none" style={{ height: "440px", touchAction: "pan-y" }}>
+          <div className="w-full pointer-events-none h-[440px] touch-pan-y">
             <Swiper
               modules={[Autoplay]}
               direction="vertical"

@@ -1,4 +1,3 @@
-"use client";
 import React from "react";
 import bg from "@/asset/profiles/cta-banner.svg";
 import About from "@/asset/home/about-frisbi.png";
@@ -6,18 +5,16 @@ import Link from "next/link";
 import Image from "next/image";
 import { Check } from "lucide-react";
 
-import dynamic from "next/dynamic";
-
-const HeroSlider = dynamic(() => import("@/components/HeroSlider"), { ssr: true });
-const ServicesSection = dynamic(() => import("@/components/ServiceCard"), { ssr: true });
-const CustomSlider = dynamic(() => import("@/components/Slider"), { ssr: true });
-const MarqueeLogos = dynamic(() => import("@/components/MarqueeLogos"), { ssr: true });
-const FAQSection = dynamic(() => import("@/components/AccordionCorporate"), { ssr: true });
-const ContactSection = dynamic(() => import("@/components/ContactSection"), { ssr: true });
-const HowToShip = dynamic(() => import("@/components/HowToShip"), { ssr: true });
-const Testimonials = dynamic(() => import("@/components/Testimonials"), { ssr: true });
-const HowYourBagsTravel = dynamic(() => import("@/components/HowYourBagsTravel"), { ssr: true });
-const MobileHome = dynamic(() => import("@/components/MobileHome"), { ssr: true });
+import HeroSlider from "@/components/HeroSlider";
+import ServicesSection from "@/components/ServiceCard";
+import CustomSlider from "@/components/Slider";
+import MarqueeLogos from "@/components/MarqueeLogos";
+import FAQSection from "@/components/AccordionCorporate";
+import ContactSection from "@/components/ContactSection";
+import HowToShip from "@/components/HowToShip";
+import Testimonials from "@/components/Testimonials";
+import HowYourBagsTravel from "@/components/HowYourBagsTravel";
+import MobileHome from "@/components/MobileHome";
 
 function Home() {
   return (

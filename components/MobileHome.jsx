@@ -1,11 +1,9 @@
 import React from "react";
-import dynamic from "next/dynamic";
 
 import MobileHero from "./mobile-home/MobileHero";
 import MobileAbout from "./mobile-home/MobileAbout";
 import MobileServices from "./mobile-home/MobileServices";
-
-const HowYourBagsTravel = dynamic(() => import("@/components/HowYourBagsTravel"), { ssr: true });
+import HowYourBagsTravel from "@/components/HowYourBagsTravel";
 
 export default function MobileHome() {
   return (
