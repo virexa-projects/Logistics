@@ -51,9 +51,9 @@ const INDIA_STATES = [
 
 
 const SERVICE_PRICING = {
-    Express: { base: 699, perKg: 109 },
-    Standard: { base: 499, perKg: 79 },
-    Premium: { base: 999, perKg: 249 },
+    Express: { base: 699, perKg: 199 },
+    Standard: { base: 499, perKg: 129 },
+    Premium: { base: 999, perKg: 499 },
 };
 
 const BAG_SIZE_MULTIPLIER = {
@@ -1158,7 +1158,7 @@ export default function ShipmentFormManual({
                     </select>
                 </div>
 
-                {/* this one Express 699 for per kg 109,Standard 499 for per kg 79, premium 999 for per kg 249 undersstabd  */}
+                {/* this one Express 699 for per kg 199, Standard 499 for per kg 129, Premium 999 for per kg 499 */}
 
                 {/* Luggage */}
                 <div>
